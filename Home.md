@@ -1,7 +1,5 @@
 ## NuGet 꾸러미 사용하기
 
-[#using-the-nuget-package](#using-the-nuget-package)
-
 UniverseLib를 사용하려면 프로젝트에 NuGet 꾸러미를 추가하세요.
 
 UniverseLib에는 두 가지 NuGet 꾸러미가 있습니다:

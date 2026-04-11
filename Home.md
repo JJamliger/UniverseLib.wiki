@@ -1,7 +1,3 @@
-# 홈
-
-rainbowblood님이 2023년 5월 10일에 이 페이지를 편집함 · [15개 판](https://github.com/sinai-dev/UniverseLib/wiki/Home/_history)
-
 ## NuGet 꾸러미 사용하기
 
 [#using-the-nuget-package](#using-the-nuget-package)

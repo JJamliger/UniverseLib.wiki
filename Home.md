@@ -17,7 +17,7 @@ Mono와 IL2CPP를 모두 대상으로 하는 모드를 빌드하는 경우, 각 
 
 dotnet SDK 형식 프로젝트에서는 각 `PackageReference`를 조건부 `ItemGroup`에 넣으면 됩니다. 이 예시는 빌드 구성 이름이 `IL2CPP`와 `Mono`라고 가정하고 있으니, 필요에 따라 바꾸세요.
 
-```
+```csproj
 <!-- IL2CPP NuGet -->
 <ItemGroup Condition="'$(Configuration)'=='IL2CPP'">
 <PackageReference Include="rainbowblood.UniverseLib.IL2CPP" Version="2.*" />

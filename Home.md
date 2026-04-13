@@ -11,8 +11,6 @@ UniverseLib에는 두 가지 NuGet 꾸러미가 있습니다:
 
 ## 범용 Mono+IL2CPP 프로젝트
 
-[#universal-monoil2cpp-projects](#universal-monoil2cpp-projects)
-
 Mono와 IL2CPP를 모두 대상으로 하는 모드를 빌드하는 경우, 각 대상마다 별도의 빌드 구성이 필요합니다.
 
 dotnet SDK 형식 프로젝트에서는 각 `PackageReference`를 조건부 `ItemGroup`에 넣으면 됩니다. 이 예시는 빌드 구성 이름이 `IL2CPP`와 `Mono`라고 가정하고 있으니, 필요에 따라 바꾸세요.
